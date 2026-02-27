@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Politique de confidentialité — LocProd</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary: #e91e8c;
+            --primary-dark: #c4177a;
+            --bg: #fdf2f2;
+            --bg-card: #ffffff;
+            --text: #1f1f1f;
+            --text-muted: #4a4a4a;
+            --border: #f0d4e0;
+            --accent: #e91e8c;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.7;
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 2rem 1.5rem;
+        }
+
+        header {
+            text-align: center;
+            padding: 3rem 0;
+            border-bottom: 1px solid var(--border);
+            margin-bottom: 3rem;
+        }
+
+        .logo {
+            margin-bottom: 1rem;
+        }
+
+        .logo img {
+            width: 120px;
+            height: 120px;
+            object-fit: contain;
+        }
+
+        .logo-text {
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: var(--primary);
+            font-style: italic;
+        }
+
+        header h1 {
+            font-size: 1.5rem;
+            font-weight: 600;
+            color: var(--text);
+            margin-bottom: 0.5rem;
+        }
+
+        .last-update {
+            color: var(--text-muted);
+            font-size: 0.9rem;
+        }
+
+        .intro {
+            background: var(--bg-card);
+            border-radius: 12px;
+            padding: 1.5rem;
+            margin-bottom: 2rem;
+            border-left: 4px solid var(--primary);
+        }
+
+        .intro p {
+            color: var(--text-muted);
+        }
+
+        section {
+            margin-bottom: 2.5rem;
+        }
+
+        h2 {
+            font-size: 1.25rem;
+            font-weight: 600;
+            color: var(--text);
+            margin-bottom: 1rem;
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+        }
+
+        h2 .number {
+            background: var(--primary);
+            color: white;
+            width: 32px;
+            height: 32px;
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 0.9rem;
+            font-weight: 600;
+        }
+
+        h3 {
+            font-size: 1rem;
+            font-weight: 500;
+            color: var(--accent);
+            margin: 1rem 0 0.5rem;
+        }
+
+        p {
+            color: var(--text-muted);
+            margin-bottom: 0.75rem;
+        }
+
+        ul {
+            list-style: none;
+            margin: 0.5rem 0;
+        }
+
+        ul li {
+            color: var(--text-muted);
+            padding: 0.4rem 0;
+            padding-left: 1.5rem;
+            position: relative;
+        }
+
+        ul li::before {
+            content: "•";
+            color: var(--primary);
+            font-weight: bold;
+            position: absolute;
+            left: 0;
+        }
+
+        .card {
+            background: var(--bg-card);
+            border-radius: 12px;
+            padding: 1.5rem;
+            border: 1px solid var(--border);
+            box-shadow: 0 2px 8px rgba(233, 30, 140, 0.08);
+        }
+
+        .contact-card {
+            background: linear-gradient(135deg, #fff5f8, #ffe0ec);
+            border: 1px solid var(--primary);
+            text-align: center;
+            padding: 2rem;
+        }
+
+        .contact-card .email {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            color: var(--accent);
+            font-size: 1.1rem;
+            font-weight: 500;
+            margin-top: 1rem;
+        }
+
+        footer {
+            text-align: center;
+            padding: 2rem 0;
+            border-top: 1px solid var(--border);
+            margin-top: 3rem;
+        }
+
+        footer p {
+            color: var(--text-muted);
+            font-size: 0.85rem;
+        }
+
+        @media (max-width: 640px) {
+            .container {
+                padding: 1rem;
+            }
+
+            header {
+                padding: 2rem 0;
+            }
+
+            .logo {
+                font-size: 2rem;
+            }
+
+            header h1 {
+                font-size: 1.25rem;
+            }
+
+            h2 {
+                font-size: 1.1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="logo">
+                <img src="logo.png" alt="LocProd Logo">
+            </div>
+            <h1>Politique de confidentialité</h1>
+            <p class="last-update">Dernière mise à jour : 27 février 2026</p>
+        </header>
+
+        <div class="intro">
+            <p>Bienvenue sur LocProd. La protection de vos données personnelles est une priorité. Cette politique explique quelles informations nous collectons, comment nous les utilisons et quels sont vos droits.</p>
+        </div>
+
+        <section>
+            <h2><span class="number">1</span>Informations collectées</h2>
+            <div class="card">
+                <h3>a) Informations fournies par l'utilisateur</h3>
+                <ul>
+                    <li>MENDY Romaric</li>
+                    <li>rmendy75@gmail.com</li>
+                </ul>
+
+                <h3>b) Données de localisation</h3>
+                <p>LocProd utilise la localisation afin de :</p>
+                <ul>
+                    <li>Afficher les produits proches de vous</li>
+                    <li>Permettre la publication de produits sur une carte</li>
+                    <li>Améliorer l'expérience utilisateur</li>
+                </ul>
+                <p>Vous pouvez désactiver la localisation dans les paramètres de votre téléphone.</p>
+
+                <h3>c) Données techniques</h3>
+                <ul>
+                    <li>Type d'appareil</li>
+                    <li>Version de l'application</li>
+                    <li>Logs et données de diagnostic</li>
+                    <li>Identifiants techniques</li>
+                </ul>
+            </div>
+        </section>
+
+        <section>
+            <h2><span class="number">2</span>Utilisation des données</h2>
+            <div class="card">
+                <p>Nous utilisons les données pour :</p>
+                <ul>
+                    <li>Fournir les fonctionnalités de l'application</li>
+                    <li>Afficher les produits sur la carte</li>
+                    <li>Permettre la communication entre utilisateurs</li>
+                    <li>Améliorer l'application</li>
+                    <li>Assurer la sécurité et prévenir la fraude</li>
+                </ul>
+            </div>
+        </section>
+
+        <section>
+            <h2><span class="number">3</span>Partage des données</h2>
+            <div class="card">
+                <p><strong>Nous ne vendons pas vos données personnelles.</strong></p>
+                <ul>
+                    <li>Services techniques (hébergement, analytics, stockage)</li>
+                    <li>Autorités légales si requis par la loi</li>
+                    <li>Autres utilisateurs (uniquement les informations publiques liées aux produits)</li>
+                </ul>
+            </div>
+        </section>
+
+        <section>
+            <h2><span class="number">4</span>Stockage et sécurité</h2>
+            <div class="card">
+                <p>Les données sont stockées sur des serveurs sécurisés. Nous mettons en place des mesures techniques et organisationnelles pour protéger vos informations.</p>
+                <p>Cependant, aucun système n'est totalement sécurisé.</p>
+            </div>
+        </section>
+
+        <section>
+            <h2><span class="number">5</span>Conservation des données</h2>
+            <div class="card">
+                <p>Nous conservons les données :</p>
+                <ul>
+                    <li>Tant que votre compte est actif</li>
+                    <li>Ou le temps nécessaire aux obligations légales</li>
+                    <li>Jusqu'à suppression du compte</li>
+                </ul>
+            </div>
+        </section>
+
+        <section>
+            <h2><span class="number">6</span>Vos droits (RGPD)</h2>
+            <div class="card">
+                <p>Conformément au Règlement Général sur la Protection des Données (RGPD), vous pouvez :</p>
+                <ul>
+                    <li>Accéder à vos données</li>
+                    <li>Corriger vos données</li>
+                    <li>Supprimer votre compte</li>
+                    <li>Retirer votre consentement</li>
+                    <li>Demander la portabilité des données</li>
+                </ul>
+                <p>Pour exercer vos droits, contactez-nous par email.</p>
+            </div>
+        </section>
+
+        <section>
+            <h2><span class="number">7</span>Comptes utilisateurs</h2>
+            <div class="card">
+                <p>Vous êtes responsable des informations que vous publiez. Les contenus publiés (produits, photos, descriptions) peuvent être visibles par d'autres utilisateurs.</p>
+            </div>
+        </section>
+
+        <section>
+            <h2><span class="number">8</span>Enfants</h2>
+            <div class="card">
+                <p>LocProd n'est pas destiné aux personnes de moins de 13 ans (ou 16 selon pays).</p>
+            </div>
+        </section>
+
+        <section>
+            <h2><span class="number">9</span>Modifications</h2>
+            <div class="card">
+                <p>Nous pouvons modifier cette politique. Vous serez informé en cas de changement important.</p>
+            </div>
+        </section>
+
+        <section>
+            <h2><span class="number">10</span>Contact</h2>
+            <div class="card contact-card">
+                <p>Pour toute question concernant cette politique de confidentialité :</p>
+                <div class="email">
+                    📧 contact@locprod.com
+                </div>
+                <p style="margin-top: 1rem;">👤 Responsable : LocProd</p>
+            </div>
+        </section>
+
+        <footer>
+            <p>© 2026 LocProd. Tous droits réservés.</p>
+        </footer>
+    </div>
+</body>
+</html>
